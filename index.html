@@ -28,7 +28,7 @@
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Faster+One:400&display=swap"></noscript>
   <link rel="preload" href="https://fonts.googleapis.com/css?family=Raleway:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Raleway:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i&display=swap"></noscript>
-  <link rel="preload" as="style" href="assets/mobirise/css/mbr-additional.css?v=8v8Bez"><link rel="stylesheet" href="assets/mobirise/css/mbr-additional.css?v=8v8Bez" type="text/css">
+  <link rel="preload" as="style" href="assets/mobirise/css/mbr-additional.css?v=B2uVm1"><link rel="stylesheet" href="assets/mobirise/css/mbr-additional.css?v=B2uVm1" type="text/css">
 
   
   
@@ -145,7 +145,7 @@
         <div class="row py-2 justify-content-center">
             <div class="col-12 col-lg-6  col-md-8 " data-form-type="formoid">
                 <div data-form-alert="" hidden="">Thanks for subscribing! I'll let You know of any renewals!</div>
-                <form class="mbr-form" action="https://mobirise.eu/" method="post" data-form-title="Mobirise Form"><input type="hidden" name="email" data-form-email="true" value="QWgSO0cWyU2BPSMveii8RDtVIs0T2bdb2GuLCk/yBD6w8ZjBDsRbVlRuzE7O+BjpS4Uo+QKjf0LzZ0rZ7+6rn6ZXoAdWeh4ZeVgI9lcCO2ecxBwWwEtkQ9/lQjOG+5Ee">
+                <form class="mbr-form" action="https://mobirise.eu/" method="post" data-form-title="Mobirise Form"><input type="hidden" name="email" data-form-email="true" value="wu0Pbk5Rkg4EVS4KvGo56EJQeDzh4AB28kBCsyj8b541a/mP4ZuybbrmpoEAGbQMsDo9AY8z6TZvKSctfsySmfkwcI4Dx+pfsdVdfa5E69PhqJo1/yJbigkr5WFZmuk0">
                     <div class="mbr-subscribe input-group">
                         <input class="form-control" type="email" name="email" placeholder="Email" data-form-field="Email" required="" id="email-form3-b0">
                         <span class="input-group-btn"><button href="" type="submit" class="btn btn-secondary display-4">SUBSCRIBE</button></span>
@@ -181,58 +181,6 @@
     </div>
 </section>
 
-<div style="width:100%; height:400px; overflow:hidden; position:relative;">
-  <!-- Slides Container (now 400% width for 4 slides) -->
-  <div style="display:flex; width:500%; height:100%; transition:transform 1.3s ease;" id="slides">
-    <!-- Each slide now takes 25% of container (400% / 4 = 100%) -->
-    <a href="https://products.zplane.de" target="_blank" style="width:20%; height:100%;">
-      <img src="assets/images/background1.jpg" style="width:100%; height:100%; object-fit:cover;">
-    </a>
-    <a href="https://pluginboutique.com/?a_aid=67dd933dd19de" target="_blank" style="width:20%; height:100%;">
-      <img src="assets/images/background2.jpg" style="width:100%; height:100%; object-fit:cover;">
-    </a>
-    <a href="https://pulsar.audio" target="_blank" style="width:20%; height:100%;">
-      <img src="assets/images/background3.jpg" style="width:100%; height:100%; object-fit:cover;">
-    </a>
-    <a href="https://soundmorph.com/?bg_ref=pTXICve3a2" target="_blank" style="width:20%; height:100%;">
-      <img src="assets/images/background4.jpg" style="width:100%; height:100%; object-fit:cover;">
-    </a>
-    <a href="https://www.plugin-alliance.com/" target="_blank" style="width:20%; height:100%;">
-      <img src="assets/images/background5.jpg" style="width:100%; height:100%; object-fit:cover;">
-    </a>
-  </div>
-
-  <!-- Navigation Dots (for 4 slides) -->
-  <div style="position:absolute; bottom:20px; left:0; right:0; text-align:center;">
-    <button onclick="goToSlide(0)" style="width:20px; height:20px; border-radius:50%; border:none; cursor:pointer; background:#FF3366; margin:0 10px; cursor:pointer; transition:background 0.3s;"></button>
-    <button onclick="goToSlide(1)" style="width:20px; height:20px; border-radius:50%; border:none; cursor:pointer; background:#FF3366; margin:0 10px; cursor:pointer; transition:background 0.3s;"></button>
-    <button onclick="goToSlide(2)" style="width:20px; height:20px; border-radius:50%; border:none; cursor:pointer; background:#FF3366; margin:0 10px; cursor:pointer; transition:background 0.3s;"></button>
-    <button onclick="goToSlide(3)" style="width:20px; height:20px; border-radius:50%; border:none; cursor:pointer; background:#FF3366; margin:0 10px; cursor:pointer; transition:background 0.3s;"></button>
-    <button onclick="goToSlide(4)" style="width:20px; height:20px; border-radius:50%; border:none; cursor:pointer; background:#FF3366; margin:0 10px; cursor:pointer; transition:background 0.3s;"></button>
-  </div>
-</div>
-
-<script>
-  let currentSlide = 0;
-  const totalSlides = 5; // Update to match your slide count
-
-  function goToSlide(n) {
-    currentSlide = n;
-    document.getElementById('slides').style.transform = `translateX(-${currentSlide * 20}%)`;
-    
-    // Update dot colors
-    document.querySelectorAll('#dots button').forEach((dot, index) => {
-      dot.style.background = index === currentSlide ? '#fff' : 'rgba(255,255,255,0.5)';
-    });
-  }
-
-  // Auto-rotate every 5 seconds
-  setInterval(() => {
-    currentSlide = (currentSlide >= totalSlides - 1) ? 0 : currentSlide + 1;
-    goToSlide(currentSlide);
-  }, 8000);
-</script>
-
 <section class="header7 cid-vhbKP7duzl mbr-parallax-background" id="header7-bn">
 
     
@@ -249,7 +197,7 @@
                     <p class="mbr-text mbr-fonts-style display-5">"Neoned" is a love letter to glowing city streets, late-night drives, and the beautiful ache of synthesized memories. Every sound is crafted to sit perfectly between vintage character and modern aggression - fat, gritty, and deeply alive. Deep dive into the digital sonic of Massive X 💪🏻<br><br>!Requirements:
 <br><a href="https://www.pluginboutique.com/product/1-Instruments/4-Synth/10604-MASSIVE-X/?a_aid=67dd933dd19de" class="text-primary" target="_blank"><strong>Massive X</strong></a>  plugin in AUi, AAX, VST2 or VST3 [affiliate link]<br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/Neoned" target="_blank">Gumroad $2+</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/Neoned" target="_blank">Gumroad $10+</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/bHrGnEw4iac?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -275,7 +223,7 @@
 <br>!Requirements:
 <br>bx_oberhausen plugin in AUi, AAX, VST2 or VST3<br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/Pulcher" target="_blank">Gumroad $2+</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/Pulcher" target="_blank">Gumroad $10+</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/W93GAS524vs?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -302,7 +250,7 @@
 <br>!Requirements:
 <br>DS Thorn plugin in AUi, AAX, VST2 or VST3<br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/Xpression3" target="_blank">Gumroad $2+</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/Xpression3" target="_blank">Gumroad $10+</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/KxTM3AoGPV4?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -326,7 +274,7 @@
                 <div class="mbr-section-text mbr-white pb-3">
                     <p class="mbr-text mbr-fonts-style display-5">Capture the raw, warm, and slightly unstable soul of a classic polysynth PS-20 emulated by Cherry Audio. "1978 Reborn" is the definitive preset pack of 54 presets that bridges 1978 and today, direct injection of authentic analog character.<br><br><strong>!Requirements:<br></strong><a href="https://www.pluginboutique.com/product/1-Instruments/4-Synth/7618-PS-20/?a_aid=67dd933dd19de" class="text-primary" target="_blank"><strong>PS-20&nbsp;</strong></a>plugin in AUi, AAX, VST2 or VST3 [affiliate link]<br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/1978Reborn" target="_blank">Gumroad $2+</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/1978Reborn" target="_blank">Gumroad $10+</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/Cfrp2NcYTKc?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -352,7 +300,7 @@
 <br><strong>!Requirements: 
 <br></strong>Vital plugin in AUi, VST2 or VST3<br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/Octobillion808sBassesLeadsPads" target="_blank">Gumroad $2+</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/Octobillion808sBassesLeadsPads" target="_blank">Gumroad $10+</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/HB5zmS5s50o?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -400,7 +348,7 @@
                 <div class="mbr-section-text mbr-white pb-3">
                     <p class="mbr-text mbr-fonts-style display-5">"The Zest" is your definitive toolkit for the lush, commanding tones of the legendary Memorymoog, faithfully recreated by Cherry Audio. I've meticulously designed 79 presets that capture the synth's iconic sonic power, putting rumbling Basses, singing Leads, beautifully textured Pads and sparkling Plucks at your fingertips.<br><br><strong>!Requirements:<br></strong><a href="https://www.pluginboutique.com/product/1-Instruments/4-Synth/7831-Memorymode/?a_aid=67dd933dd19de" class="text-primary" target="_blank"><strong>Memorymode&nbsp;</strong></a>plugin in AUi, AAX, VST2 or VST3 [affiliate link]<br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/TheZest" target="_blank">Gumroad $2+</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/TheZest" target="_blank">Gumroad $10+</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/M24yHPI8oXk?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -424,7 +372,7 @@
                 <div class="mbr-section-text mbr-white pb-3">
                     <p class="mbr-text mbr-fonts-style display-5">Unlock the evolving power of Massive X. "Crystals" delivers 50 pristine presets where every sound morphs into another with a single Macro knob. Experience 10 Basses, 20 Pads, 10 Leads, and 10 Plucks that don't just play - they transform, giving you an infinite palette of tones 🌌💪🏻<br><br><strong>!Requirements:<br></strong><a href="https://www.pluginboutique.com/product/1-Instruments/4-Synth/10604-MASSIVE-X/?a_aid=67dd933dd19de" class="text-primary" target="_blank"><strong>Massive X&nbsp;</strong></a>plugin in AUi, AAX, VST2 or VST3 [affiliate link]<br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/Crystals" target="_blank">Gumroad $2+</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/Crystals" target="_blank">Gumroad $10+</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/H3IPnsx9xFs?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -448,7 +396,7 @@
                 <div class="mbr-section-text mbr-white pb-3">
                     <p class="mbr-text mbr-fonts-style display-5">80 presets for Dreamsynth dive deeper into the lush and crystalline vintage-inspired pallete of Cherry Audio's beloved hybrid synthesizer 🌌🎹<br><br><strong>!Requirements:<br></strong><a href="https://www.pluginboutique.com/product/1-Instruments/4-Synth/8856-Dreamsynth?a_aid=67dd933dd19de" class="text-primary" target="_blank"><strong>Dreamsynth&nbsp;</strong></a>plugin in AUi, AAX, VST2 or VST3 [affiliate link]<br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/DREAMR2" target="_blank">Gumroad $2+</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/DREAMR2" target="_blank">Gumroad $10+</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/8lb5uA4uIIs?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -500,7 +448,7 @@
 <br><strong>!Requirements: 
 <br></strong>Vital plugin in AUi, VST2 or VST3&nbsp;<br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/OctobillionPadsSeqSeqDrums" target="_blank">Gumroad $2+</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/OctobillionPadsSeqSeqDrums" target="_blank">Gumroad $10+</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/xb6vR0DL-38?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -526,7 +474,7 @@
 <br><br>💜 You can support the owner of these beauties checking out photo <a href="https://www.amazon.com/100-Memories-Sweet-Pea-My-Sweetie/dp/B0F7B1NKP2" class="text-primary" target="_blank"><strong>album featuring 100 photos of Sweet-Pea</strong></a><br><a href="https://www.amazon.com/100-Memories-Sweet-Pea-My-Sweetie/dp/B0F7B1NKP2" class="text-primary" target="_blank"><strong><br></strong></a><strong>!Requirements: 
 <br></strong>Phase Plant plugin in AUi, AAX, VST2 or VST3<br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/SweetPeaandHoneysuckle" target="_blank">Gumroad $2+</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/SweetPeaandHoneysuckle" target="_blank">Gumroad $10+</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/ElYqiNw9i0o?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -576,7 +524,7 @@
                     <p class="mbr-text mbr-fonts-style display-5">55 (+43)  presets to widen and fulfill your arsenal of ARP2600's duophonic replication CA2600 by Cherry Audio.<br><br><strong>!Requirements: 
 <br></strong>CA2600 plugin in AUi, AAX, VST2 or VST3<br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/abyssi4" target="_blank">Gumroad $2+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/3tUw8f" target="_blank">Beatstars $2</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/abyssi4" target="_blank">Gumroad $10+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/3tUw8f" target="_blank">Beatstars $2</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/gGdl3opKwvU?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -602,7 +550,7 @@
 <br>!Requirements:
 <br>Knifonium plugin in AAX Native, AU, VST2 or VST3<br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/C2Threat" target="_blank">Gumroad $2+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/JHWQMX" target="_blank">Beatstars $2</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/C2Threat" target="_blank">Gumroad $10+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/JHWQMX" target="_blank">Beatstars $2</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/6A67onRI84s?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -628,7 +576,7 @@
 <br>!Requirements:
 <br>DS Thorn plugin in AUi, AAX, VST2 or VST3<br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/JellyWorld" target="_blank">Gumroad $2+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/dQ5zZZ" target="_blank">Beatstars $2</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/JellyWorld" target="_blank">Gumroad $10+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/dQ5zZZ" target="_blank">Beatstars $2</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/JkPRkBqNmy4?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -653,7 +601,7 @@
                     <p class="mbr-text mbr-fonts-style display-5">Make your production blaze with sticky liquid sweetness to underline its sugary tints 🍭 40 presets of 10 Basses, 10 Leads, 10 Pads and 10 Plucks will gladly serve the taste 🍧<br><br><strong>!Requirements: 
 <br></strong>Phase Plant plugin in AUi, AAX, VST2 or VST3<br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/LiquidGlaze" target="_blank">Gumroad $2+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/bc9RNQ" target="_blank">Beatstars $2</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/LiquidGlaze" target="_blank">Gumroad $10+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/bc9RNQ" target="_blank">Beatstars $2</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/b396ZlU-kTM?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -680,7 +628,7 @@
 <br>!Requirements:
 <br>DS Thorn plugin in AUi, AAX, VST2 or VST3<br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/Xpression2" target="_blank">Gumroad $2+</a> <a class="btn btn-md btn-primary display-4" href="https://www.beatstars.com/octo8r/sound-kits/240259" target="_blank">Beatstars $2</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/Xpression2" target="_blank">Gumroad $10+</a> <a class="btn btn-md btn-primary display-4" href="https://www.beatstars.com/octo8r/sound-kits/240259" target="_blank">Beatstars $2</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/N9h-J-f2wcg?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -728,7 +676,7 @@
                 <div class="mbr-section-text mbr-white pb-3">
                     <p class="mbr-text mbr-fonts-style display-5">"Ad Astra" is a celestial journey of 47 meticulously crafted presets for the Oberhausen synthesizer 💜 Every preset transforms into an entirely new sonic landscape with the Modwheel control to inspire your boundless creativity.<br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/AdAstra" target="_blank">Gumroad $2+</a> <a class="btn btn-md btn-primary display-4" href="https://www.beatstars.com/octo8r/sound-kits/238531" target="_blank">Beatstars $2</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/AdAstra" target="_blank">Gumroad $10+</a> <a class="btn btn-md btn-primary display-4" href="https://www.beatstars.com/octo8r/sound-kits/238531" target="_blank">Beatstars $2</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/rYZtdt5h-Tc?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -772,7 +720,7 @@
                     <p class="mbr-text mbr-fonts-style display-5">Designed to evoke dystopian mood with a slight presence of LORN's signature style, Echoes Of Apricity is a haunting collection of presets for Phase Plant, blending the fragile warmth of human emotion with the cold precision of digitized soundscapes in 45 included presets.&nbsp;🔥👾🔥<br><br><strong>!Requirements: 
 <br></strong>Phase Plant plugin in AUi, AAX, VST2 or VST3<br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/OctobillionLeadsPlucks" target="_blank">Gumroad $2+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/Lo53zK" target="_blank">Beatstars $2</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/OctobillionLeadsPlucks" target="_blank">Gumroad $10+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/Lo53zK" target="_blank">Beatstars $2</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/7DV6L2bXVeQ?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -797,7 +745,7 @@
                     <p class="mbr-text mbr-fonts-style display-5">71 presets to ascend with Nemesis by Tone2 Audiosoftware.<br><br><strong>!Requirements: 
 </strong><br>Nemesis plugin in AUi, AAX, VST2 or VST3<br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/XGODX" target="_blank">Gumroad $2+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/6FGK11" target="_blank">Beatstars $2</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/XGODX" target="_blank">Gumroad $10+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/6FGK11" target="_blank">Beatstars $2</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/0XLbZr5xvYg?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -823,7 +771,7 @@
 <br><strong>!Requirements: 
 <br></strong>Vital plugin in AUi, VST2 or VST3&nbsp;<br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/OctobillionLeadsPadsPlucks" target="_blank">Gumroad $2+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/Ojh3V0" target="_blank">Beatstars $2</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/OctobillionLeadsPadsPlucks" target="_blank">Gumroad $10+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/Ojh3V0" target="_blank">Beatstars $2</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/b5tIXr5quB8?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -872,7 +820,7 @@
                     <p class="mbr-text mbr-fonts-style display-5">Tame The Fabric of Being. Bend it, stretch it, morph it and embark on new sonic journeys with&nbsp;36 presets morphable prests, 60 Wavetables and 30 samples (+4 bonused)&nbsp;🌌<br><br><strong>!Requirements: 
 <br></strong>Phase Plant plugin in AUi, AAX, VST2 or VST3<br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/TheFabricOfBeing" target="_blank">Gumroad $2+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/Ak4I5X" target="_blank">Beatstars $2</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/TheFabricOfBeing" target="_blank">Gumroad $10+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/Ak4I5X" target="_blank">Beatstars $2</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/rV3bZe2yXKg?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -897,7 +845,7 @@
                     <p class="mbr-text mbr-fonts-style display-5">Spiral Ascent appends your production with 61 presets consisting of ethereal Atmos and Pads, rude Basses, harsh Leads and varied Plucks. 🔥🧬 Some of them are Modwheel morphable 💪<br><br><strong>!Requirements: 
 <br></strong>Spire plugin in AUi, AAX, VST2 or VST3<br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/SpiralAcsent" target="_blank">Gumroad $2+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/EDFYQ6" target="_blank">Beatstars $2</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/SpiralAcsent" target="_blank">Gumroad $10+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/EDFYQ6" target="_blank">Beatstars $2</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/9Y0ALhh__Pg?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -921,7 +869,7 @@
                 <div class="mbr-section-text mbr-white pb-3">
                     <p class="mbr-text mbr-fonts-style display-5">Enliven your production by 135 One Shots made in Vital 🥁<br>Include 808s, Kicks, Snares and Toms.<br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/DrumVitalizer" target="_blank">Gumroad $2+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/p5NT0X" target="_blank">Beatstars $2</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/DrumVitalizer" target="_blank">Gumroad $10+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/p5NT0X" target="_blank">Beatstars $2</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/X4-5ykrVQmo?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -945,7 +893,7 @@
                 <div class="mbr-section-text mbr-white pb-3">
                     <p class="mbr-text mbr-fonts-style display-5">"Mammoth" exemplifies slowness, solidity and natural beauty of Memorymode by Cherry Audio in its&nbsp;68 presets<br><br><strong>!Requirements:<br></strong>Memorymode in VST3, VST2, AU or AAX format<br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/Mammoth" target="_blank">Gumroad $2+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/5AoIcH" target="_blank">Beatstars $2</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/Mammoth" target="_blank">Gumroad $10+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/5AoIcH" target="_blank">Beatstars $2</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/LNLu1zZcOu0?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -971,7 +919,7 @@
 <br><br><strong>!Requirements: 
 <br></strong>F.'em plugin in AUi, AAX, VST2 or VST3<br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/fff-em" target="_blank">Gumroad $2+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/EGbYqH" target="_blank">Beatstars $2</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/fff-em" target="_blank">Gumroad $10+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/EGbYqH" target="_blank">Beatstars $2</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/0XLbZr5xvYg?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -996,7 +944,7 @@
                     <p class="mbr-text mbr-fonts-style display-5">55 (+55) presets is going to tickle your entrails by barbaric nature of analog world reveals in CA2600.<br><br><strong>!Requirements: 
 <br></strong>CA2600 plugin in AUi, AAX, VST2 or VST3<br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/abyssi3" target="_blank">Gumroad $2+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/1njEFi" target="_blank">Beatstars $2</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/abyssi3" target="_blank">Gumroad $10+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/1njEFi" target="_blank">Beatstars $2</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/JdDthM-rpb0?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -1021,7 +969,7 @@
                     <p class="mbr-text mbr-fonts-style display-5">This is extension of 20 morphable Sequences and 10 morphable Pads for Vital synth presets pack&nbsp;<a href="index.html#header7-9x"><strong>Octobillion</strong></a><br><br><strong>!Requirements:
 <br></strong>Vital plugin in AUi, VST2 or VST3&nbsp;<br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/SequencesAndPads" target="_blank">Gumroad $2+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/kLgQgu" target="_blank">Beatstars $2</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/SequencesAndPads" target="_blank">Gumroad $10+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/kLgQgu" target="_blank">Beatstars $2</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/x8RYzrU79zE?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -1042,7 +990,7 @@
                 <h2 class="align-left mbr-bold mbr-white pb-3 mbr-fonts-style display-2"><span style="font-weight: normal;"><a href="index.html#info3-9m" class="text-white">GOAT- Serum Skin</a></span></h2>
                 <h3 class="mbr-section-subtitle align-left mbr-light mbr-white pb-3 mbr-fonts-style display-5">Awaken your greatness inside 😈🤘🏻<br><br>❗️Please, pay attention❗️<div><span style="font-size: 1.2rem;">This Skin works ONLY in 110% Zoom or above</span><span style="font-size: 1.4rem;">👌🏻</span><br></div></h3>
                 
-                <div class="mbr-section-btn align-left py-4"><a class="btn btn-primary display-4" href="https://octo8r.gumroad.com/l/SerumSkin-GOAT" target="_blank">Gumroad $2+</a> <a class="btn btn-primary display-4" href="https://bsta.rs/rvoI9H" target="_blank">Beatstars $2</a></div>
+                <div class="mbr-section-btn align-left py-4"><a class="btn btn-primary display-4" href="https://octo8r.gumroad.com/l/SerumSkin-GOAT" target="_blank">Gumroad $10+</a> <a class="btn btn-primary display-4" href="https://bsta.rs/rvoI9H" target="_blank">Beatstars $2</a></div>
             </div>
         </div>
     </div>
@@ -1064,7 +1012,7 @@
                     <p class="mbr-text mbr-fonts-style display-5">Face Melt 2 is 50 presets modest successor of previous idea of "melted" sound represented in Face Melt but already with a pinch of normalized sonic.<br><br><strong>!Requirements: 
 </strong><br>BX_Oberhausen plugin in AAX Native, AU, VST2 or VST3<br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/FaceMelt2" target="_blank">Gumroad $2+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/9IFUCA" target="_blank">Beatstars $2</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/FaceMelt2" target="_blank">Gumroad $10+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/9IFUCA" target="_blank">Beatstars $2</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/uDQZN4ySpYk?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -1085,7 +1033,7 @@
                 <h2 class="align-left mbr-bold mbr-white pb-3 mbr-fonts-style display-2"><span style="font-weight: normal;"><a href="index.html#info3-9d" class="text-white">BLOSSOM - Serum Skin</a></span></h2>
                 <h3 class="mbr-section-subtitle align-left mbr-light mbr-white pb-3 mbr-fonts-style display-5">Add the nature vibe into your routine workflow 🥳🌸<br><br>❗️Please, pay attention❗️<div><span style="font-size: 1.2rem;">This Skin works ONLY in 110% Zoom or above&nbsp;</span><span style="font-size: 1.4rem;">👌🏻</span><br></div></h3>
                 
-                <div class="mbr-section-btn align-left py-4"><a class="btn btn-primary display-4" href="https://octo8r.gumroad.com/l/SerumSkin-Blossom" target="_blank">Gumroad $2+</a> <a class="btn btn-primary display-4" href="https://bsta.rs/tafEq5" target="_blank">Beatstars $2</a></div>
+                <div class="mbr-section-btn align-left py-4"><a class="btn btn-primary display-4" href="https://octo8r.gumroad.com/l/SerumSkin-Blossom" target="_blank">Gumroad $10+</a> <a class="btn btn-primary display-4" href="https://bsta.rs/tafEq5" target="_blank">Beatstars $2</a></div>
             </div>
         </div>
     </div>
@@ -1107,7 +1055,7 @@
                     <p class="mbr-text mbr-fonts-style display-5">42 (+49) presets empowers you with wonderful Cherry Audio duophonic replication of ARP 2600 synthesizer.<br><br><strong>!Requirements: 
 <br></strong>CA2600 plugin in AUi, AAX, VST2 or VST3<br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/abyssi2" target="_blank">Gumroad $2+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/sklVRw" target="_blank">Beatstars $2</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/abyssi2" target="_blank">Gumroad $10+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/sklVRw" target="_blank">Beatstars $2</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/Lg8Q4Ub7_s0?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -1130,9 +1078,9 @@
                 <h1 class="mbr-section-title mbr-white pb-3 mbr-fonts-style display-2"><a href="index.html#header7-9a" class="text-white">BEAST</a></h1>
                 <div class="mbr-section-text mbr-white pb-3">
                     <p class="mbr-text mbr-fonts-style display-5">59 (+39) presets of the "Beast" grip for Knifonium.<br><br><strong>!Requirements:
-<br></strong>Knifonium plugin in AAX Native, AU, VST2 or VST3<br></p>
+<br></strong><a href="https://www.pluginboutique.com/product/1-Instruments/4-Synth/11481-Knif-Audio-Knifonium/?a_aid=67dd933dd19de" class="text-primary" target="_blank"><strong>Knifonium</strong> </a>plugin in AAX, AU, VST2 or VST3&nbsp;<a href="https://www.pluginboutique.com/product/1-Instruments/4-Synth/11481-Knif-Audio-Knifonium/?a_aid=67dd933dd19de" class="text-primary" target="_blank"><strong>[affiliate link]</strong></a><br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/beast" target="_blank">Gumroad $2+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/gJXdK1" target="_blank">Beatstars $2</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/beast" target="_blank">Gumroad $10+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/gJXdK1" target="_blank">Beatstars $2</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/qpeD65JLAHw?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -1157,7 +1105,7 @@
                     <p class="mbr-text mbr-fonts-style display-5">Taste the sonic of Zebralette3, small sibling of u-He Zebra2 with 43 aggressive presets 🦓.<br><br><strong>!Requirements: 
 <br></strong>Zebralette3 plugin in AUi, AAX, VST2 or VST3<br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/ZebraWorld" target="_blank">Gumroad $2+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/ZGd0o3" target="_blank">Beatstars $2</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/ZebraWorld" target="_blank">Gumroad $10+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/ZGd0o3" target="_blank">Beatstars $2</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/2BiYJPocLKI?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -1180,9 +1128,9 @@
                 <h1 class="mbr-section-title mbr-white pb-3 mbr-fonts-style display-2"><a href="index.html#header7-98" class="text-white">HOT&nbsp;ICE BEATS</a></h1>
                 <div class="mbr-section-text mbr-white pb-3">
                     <p class="mbr-text mbr-fonts-style display-5">A really good way to add a touch of absolute madness into your melodies or drum loops with 50 presets for Stutter Edit 2 by iZotope.&nbsp;<br><br><strong>!Requirements:</strong> 
-<br>Stutter Edit 2 plugin in AUi, AAX, VST2 or VST3<br></p>
+<br><a href="https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/6515-Stutter-Edit-2/?a_aid=67dd933dd19de" class="text-primary" target="_blank"><strong>Stutter Edit 2</strong></a>&nbsp;plugin in AUi, AAX, VST2 or VST3 <a href="https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/6515-Stutter-Edit-2/?a_aid=67dd933dd19de" class="text-primary" target="_blank"><strong>[affiliate link]</strong></a><br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/HotIceBeats" target="_blank">Gumroad $2+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/SrxOYp" target="_blank">Beatstars $2</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/HotIceBeats" target="_blank">Gumroad $10+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/SrxOYp" target="_blank">Beatstars $2</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/7SV0fQ8GBmY?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -1207,7 +1155,7 @@
                     <p class="mbr-text mbr-fonts-style display-5">50 variations to make granular profusion emitting from Silo by Unfiltered Audio.<br><br><strong>!Requirements:
 <br></strong>Silo plugin in AUi, AAX, VST2 or VST3<br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/TideofGrains" target="_blank">Gumroad $2+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/1mDB1x" target="_blank">Beatstars $2</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/TideofGrains" target="_blank">Gumroad $10+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/1mDB1x" target="_blank">Beatstars $2</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/zYfcHDqanDk?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -1231,7 +1179,7 @@
                 <div class="mbr-section-text mbr-white pb-3">
                     <p class="mbr-text mbr-fonts-style display-5">Harness the sonic beast LION by Unfiltered Audio&nbsp;and enjoy the grip of its fangs behind 40 presets! GROWL! 🦁<br><br><strong>!Requirements:<br></strong>LION plugin in AUi, AAX, VST2 or VST3<br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/sharpfangs" target="_blank">Gumroad $2+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/zQrZk6" target="_blank">Beatstars $2</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/sharpfangs" target="_blank">Gumroad $10+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/zQrZk6" target="_blank">Beatstars $2</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/nGevLcSFmDc?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -1256,7 +1204,7 @@
                     <p class="mbr-text mbr-fonts-style display-5">This pack gives 48 morphable presets for&nbsp;<a href="https://pocketmags.com/computer-music-magazine/january-2024" target="_blank"><strong>Icarus 1.6 synth</strong></a>.<br><br>❗️&nbsp;You may use these sounds in any versions of Icarus due to it is downward-compatible with all previous versions&nbsp;🤘🏻😉<br><br><strong>!Requirements:
 </strong><br>Icarus plugin in AUi, AAX, VST2 or VST3<br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/OnePointSix" target="_blank">Gumroad $2+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/2viElQ" target="_blank">Beatstars $2</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/OnePointSix" target="_blank">Gumroad $10+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/2viElQ" target="_blank">Beatstars $2</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/Zi2YGyj319o?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -1280,7 +1228,7 @@
                 <div class="mbr-section-text mbr-white pb-3">
                     <p class="mbr-text mbr-fonts-style display-5">Excite, 'bettermake' and add the sound of the Harman Curve into any of your mixes with 50 presets for DSM V3 🎼🔥<br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/HarmanCurve" target="_blank">Gumroad $2+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/cPKHng" target="_blank">Beatstars $2</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/HarmanCurve" target="_blank">Gumroad $10+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/cPKHng" target="_blank">Beatstars $2</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/txN5jyp-dtY?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -1305,7 +1253,7 @@
                     <p class="mbr-text mbr-fonts-style display-5">This is extension of 20 morphable Leads and 15 morphable Plucks for Vital synth presets pack&nbsp;<a href="index.html#header7-9x"><strong>Octobillion</strong></a>❤️‍🔥<br><br><strong>!Requirements:
 <br></strong>Vital plugin in AUi, VST2 or VST3<br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/OctobillionLeadsPlucks" target="_blank">Gumroad $2+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/eHv4XT" target="_blank">Beatstars $2</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/OctobillionLeadsPlucks" target="_blank">Gumroad $10+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/eHv4XT" target="_blank">Beatstars $2</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/gZA-QnCWtKw?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -1329,9 +1277,9 @@
                 <div class="mbr-section-text mbr-white pb-3">
                     <p class="mbr-text mbr-fonts-style display-5">Unwrap and enjoy dirty, fat and bubbling sound of Knifonium that heats your guts with low octave leads 🔥<br><br>Knifonium presets - 55 (+108)<br>Bitwig clips - 55
 <br>WAV loops - 55 (+2)
-<br>Midi loops - 55<br><br><strong>!Requirements:<br></strong>Knifonium plugin in AAX Native, AU, VST2 or VST3<br></p>
+<br>Midi loops - 55<br><br><strong>!Requirements:<br></strong><a href="https://www.pluginboutique.com/product/1-Instruments/4-Synth/11481-Knif-Audio-Knifonium/?a_aid=67dd933dd19de" class="text-primary" target="_blank"><strong>Knifonium </strong></a>plugin in AAX, AU, VST2 or VST3 <a href="https://www.pluginboutique.com/product/1-Instruments/4-Synth/11481-Knif-Audio-Knifonium/?a_aid=67dd933dd19de" class="text-primary" target="_blank"><strong>[affiliate link]</strong></a><br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/acidum" target="_blank">Gumroad $2+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/Rp31QQ" target="_blank">Beatstars $2</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/acidum" target="_blank">Gumroad $10+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/Rp31QQ" target="_blank">Beatstars $2</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/swi2bF_Gk_M?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -1355,7 +1303,7 @@
                 <div class="mbr-section-text mbr-white pb-3">
                     <p class="mbr-text mbr-fonts-style display-5">Embrace lo-fi colors of autumn with 100 presets for bx_oberhausen.<br><br><strong>!Requirements:</strong><br>BX_Oberhausen plugin in AAX Native, AU, VST2 or VST3<br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/AutumnVibe" target="_blank">Gumroad $2+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/1DyEQo" target="_blank">Beatstars $2</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/AutumnVibe" target="_blank">Gumroad $10+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/1DyEQo" target="_blank">Beatstars $2</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/VuVL43p7984?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -1380,7 +1328,7 @@
                     <p class="mbr-text mbr-fonts-style display-5">Atmosphere inspired by the 1968's Space Odyssey and 85 (+11) presets.<br><br><strong>!Requirements:
 <br></strong>Memorymore  plugin in AUi, AAX, VST2 or VST3<br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/TheMonolith" target="_blank">Gumroad $2+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/1CCRiB" target="_blank">Beatstars $2</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/TheMonolith" target="_blank">Gumroad $10+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/1CCRiB" target="_blank">Beatstars $2</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/g0OeAsvtYsM?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -1404,7 +1352,7 @@
                 <div class="mbr-section-text mbr-white pb-3">
                     <p class="mbr-text mbr-fonts-style display-5">"LUV-Rays" brings you 40 presets with the shine, clarity and density, the most famous characteristics of<br>Serum synth by Xfer Records.<br><br><strong>!Requirements:</strong><br>DS Thorn plugin in AUi, AAX, VST2 or VST3<br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/LUV-Rays" target="_blank">Gumroad $2+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/Kx9QU4" target="_blank">Beatstars $2</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/LUV-Rays" target="_blank">Gumroad $10+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/Kx9QU4" target="_blank">Beatstars $2</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/OkIMEz_aowA?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -1428,7 +1376,7 @@
                 <div class="mbr-section-text mbr-white pb-3">
                     <p class="mbr-text mbr-fonts-style display-5">"Xpression" imprints biting sonic tones of DS Thorn giving&nbsp;50 presets.<br><br><strong>!Requirements:</strong><br>DS Thorn plugin in AUi, AAX, VST2 or VST3<br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/Xpression" target="_blank">Gumroad $2+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/Niyhzt" target="_blank">Beatstars $2</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/Xpression" target="_blank">Gumroad $10+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/Niyhzt" target="_blank">Beatstars $2</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/bE2D8lQ-EpU?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -1453,7 +1401,7 @@
                     <p class="mbr-text mbr-fonts-style display-5">
                         "Philotes" personifies affection to sound of Tone2 Nemesis with its 75 presets.<br><br><strong>!Requirements:</strong><br>Nemesis plugin in AUi, AAX, VST2 or VST3<br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/Philotes" target="_blank">Gumroad $2+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/ESf1WH" target="_blank">Beatstars $2</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/Philotes" target="_blank">Gumroad $10+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/ESf1WH" target="_blank">Beatstars $2</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/jceR7vmVShg?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -1477,7 +1425,7 @@
                 <div class="mbr-section-text mbr-white pb-3">
                     <p class="mbr-text mbr-fonts-style display-5">Treasuring 25 atmospheric pads and 25 long-tail plucks  this pack carries you deep and calming DNA of <a href="https://cherryaudio.com/products/dreamsynth" target="_blank"><strong>Dreamsynth</strong></a> by Cherry Audio 🎼🧬🌌<br><br><strong>!Requirements:<br></strong>Memorymode plugin in AUi, AAX, VST2 or VST3<br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/awe" target="_blank">Gumroad $2+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/G20xiM" target="_blank">Beatstars $2</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/awe" target="_blank">Gumroad $10+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/G20xiM" target="_blank">Beatstars $2</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/vkiNJAAWgKc?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -1501,7 +1449,7 @@
                 <div class="mbr-section-text mbr-white pb-3">
                     <p class="mbr-text mbr-fonts-style display-5">65 (+28) presets for <a href="https://cherryaudio.com/products/memorymode" target="_blank"><strong>Memorymode</strong> </a>by Cherry Audio unveil the legendary Memorymoog's lush and power of analog that dazzled the ear of 80's. 🌌🎼<br><br><strong>!Requirements:<br></strong>Memorymode plugin in AUi, AAX, VST2 or VST3<br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/dazzle" target="_blank">Gumroad $2+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/GQj1HV" target="_blank">Beatstars $2</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/dazzle" target="_blank">Gumroad $10+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/GQj1HV" target="_blank">Beatstars $2</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/fN9qd-VwRAc?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -1526,7 +1474,7 @@
                     <p class="mbr-text mbr-fonts-style display-5">
                         This is extension of 35 morphable Bass Monsters for Vital synth presets pack <a href="index.html#header7-9x"><strong>Octobillion</strong> </a>❤️‍🔥<br><br><strong>!Requirements:<br></strong>Vital plugin in AUi, VST2 or VST3<br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/OctobillionBass6-40" target="_blank">Gumroad $2+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/hhRTMe" target="_blank">Beatstars $2</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/OctobillionBass6-40" target="_blank">Gumroad $10+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/hhRTMe" target="_blank">Beatstars $2</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/xxsg_rHuUqo?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -1551,7 +1499,7 @@
                     <p class="mbr-text mbr-fonts-style display-5">30 morphable presets for Massive synth by Native Instrument<br><br><strong>!Requirements:
 <br></strong>NI Massive plugin in AUi, AAX, VST2 or VST3<br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/Spacetime" target="_blank">Gumroad $2+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/3NDPa6" target="_blank">Beatstars $2</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/Spacetime" target="_blank">Gumroad $10+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/3NDPa6" target="_blank">Beatstars $2</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/c1fg4lB6LNo?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -1576,7 +1524,7 @@
                     <p class="mbr-text mbr-fonts-style display-5">
                         69 (+40 Bonused) presets for <strong>BX_Oberhausen&nbsp;</strong>😈<br><br><strong>!Requirements:<br></strong>Knifonium plugin in AUi, AAX, VST2 or VST3<br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/OptimeGemma" target="_blank">Gumroad $2+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/ha6WmH" target="_blank">Beatstars $2</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/OptimeGemma" target="_blank">Gumroad $10+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/ha6WmH" target="_blank">Beatstars $2</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/MTVdNWerVi0?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -1601,7 +1549,7 @@
                     <p class="mbr-text mbr-fonts-style display-5">
                         This is extension of 30 morphable Pads for Vital synth presets pack <a href="index.html#header7-9x"><strong>Octobillion</strong> </a>❤️‍🔥<br><br><strong>!Requirements:<br></strong>Vital plugin in AUi, VST2 or VST3<br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/OctobillionPads16-45" target="_blank">Gumroad $2+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/YUwY9m" target="_blank">Beatstars $2</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/OctobillionPads16-45" target="_blank">Gumroad $10+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/YUwY9m" target="_blank">Beatstars $2</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/E5hPWb4Crfc?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -1626,7 +1574,7 @@
                     <p class="mbr-text mbr-fonts-style display-5">
                         50 (+61 Bonused) presets for <strong>Knifonium.&nbsp;</strong>Powered by 26 vacuum tubes, this pure monster rushes into the analog beauty... grandeur... magnae!<br><br><strong>!Requirements:</strong><br>Knifonium plugin in AUi, AAX, VST2 or VST3<br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/magnae" target="_blank">Gumroad $2+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/laXTH0" target="_blank">Beatstars $2</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/magnae" target="_blank">Gumroad $10+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/laXTH0" target="_blank">Beatstars $2</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/9_C8bQjKS0M?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -1651,7 +1599,7 @@
                     <p class="mbr-text mbr-fonts-style display-5">
                         45+ presets for Dreamsynth emboss bright efflorescence of the vintage classics' magic tributed by Cherry Audio in this hybrid synthesizer 😎🎹<br><br><strong>!Requirements:<br></strong>Dreamsynth plugin in AUi, AAX, VST2 or VST3<br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://gumroad.com/products/ncttb/edit" target="_blank">Gumroad $2+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/IaH1P0" target="_blank">Beatstars $2</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://gumroad.com/products/ncttb/edit" target="_blank">Gumroad $10+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/IaH1P0" target="_blank">Beatstars $2</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/vLPXhraGvAY?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -1676,7 +1624,7 @@
                     <p class="mbr-text mbr-fonts-style display-5">
                         This is extension of 35 morphable Plucks for Vital synth presets pack <a href="index.html#header7-9x"><strong>Octobillion</strong> </a>❤️‍🔥<br><br><strong>!Requirements:<br></strong>Vital plugin in AUi, VST2 or VST3<br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/OctobillionPlucks11-45" target="_blank">Gumroad $2+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/6ozMEH" target="_blank">Beatstars $2</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/OctobillionPlucks11-45" target="_blank">Gumroad $10+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/6ozMEH" target="_blank">Beatstars $2</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/9whN3wMbUFI?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -1701,7 +1649,7 @@
                     <p class="mbr-text mbr-fonts-style display-5">50 presets reflect vibes of Cherry Audio duophonic replication inspired by the groundbreaking ARP 2600 synthesizer.<br><br><strong>!Requirements:
 </strong><br>CA2600 plugin in AUi, AAX, VST2 or VST3<br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/Abyssi" target="_blank">Gumroad $2+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/JsiB55" target="_blank">Beatstars $2</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/Abyssi" target="_blank">Gumroad $10+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/JsiB55" target="_blank">Beatstars $2</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/Y-sr8Rs2DsQ?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -1726,7 +1674,7 @@
                     <p class="mbr-text mbr-fonts-style display-5">This pack of 78 presets delivers you the introductory touch of NeoFM synthesis, pure sonic of improved FM embodied in Nemesis by Tone2 Audio.💛❤️‍🔥<br><br><strong>!Requirements:
 <br></strong>Nemesis plugin in AUi, VST2 or VST3<br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/Rhamnusia" target="_blank">Gumroad $2+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/xiu52j" target="_blank">Beatstars $2</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/Rhamnusia" target="_blank">Gumroad $10+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/xiu52j" target="_blank">Beatstars $2</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/Ss_Twp3I8WI?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -1750,7 +1698,7 @@
                 <div class="mbr-section-text mbr-white pb-3">
                     <p class="mbr-text mbr-fonts-style display-5">This 40 presets pack for Vital represents my first steps in this synthesizer production with the main goal to provide morphed solution rather than common preset. All of included presets have at least one macro to morph initial sound into something drastically different.&nbsp;💜<br><br><strong>!Requirements:<br></strong>Vital plugin in AUi, VST2 or VST3<br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/Octobillion" target="_blank">Gumroad $2+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/tDE8yP" target="_blank">Beatstars $2</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/Octobillion" target="_blank">Gumroad $10+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/tDE8yP" target="_blank">Beatstars $2</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/Q1OvAYEJVB8?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -1784,7 +1732,7 @@
 </div><div>- F# Maj, D# min
 </div><div>- G Maj, E min</div></h3>
                 
-                <div class="mbr-section-btn align-left py-4"><a class="btn btn-primary display-4" href="https://octo8r.gumroad.com/l/SimpleAndPlain2" target="_blank">Gumroad $2+</a> <a class="btn btn-primary display-4" href="https://bsta.rs/8gcMKy" target="_blank">Beatstars $2</a></div>
+                <div class="mbr-section-btn align-left py-4"><a class="btn btn-primary display-4" href="https://octo8r.gumroad.com/l/SimpleAndPlain2" target="_blank">Gumroad $10+</a> <a class="btn btn-primary display-4" href="https://bsta.rs/8gcMKy" target="_blank">Beatstars $2</a></div>
             </div>
         </div>
     </div>
@@ -1806,7 +1754,7 @@
                     <p class="mbr-text mbr-fonts-style display-5">Most of 252 presets are detuned and "spoiled".&nbsp;Let this Oberheim replication melt under your fingers, get defaced and show the beauty of mutilation!<br><br><strong>!Requirements: 
 </strong><br>BX_Oberhausen plugin in AAX Native, AU, VST2 or VST3<br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/FaceMelt" target="_blank">Gumroad $2+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/rpVzec" target="_blank">Beatstars $2</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/FaceMelt" target="_blank">Gumroad $10+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/rpVzec" target="_blank">Beatstars $2</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/63q-KOsYtpc?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -1840,7 +1788,7 @@
 </div><div>- F# Maj, D# min
 </div><div>- G Maj, E min</div></h3>
                 
-                <div class="mbr-section-btn align-left py-4"><a class="btn btn-primary display-4" href="https://octo8r.gumroad.com/l/SimpleAndPlain" target="_blank">Gumroad $2+</a> <a class="btn btn-primary display-4" href="https://bsta.rs/BMbanT" target="_blank">Beatstars $2</a></div>
+                <div class="mbr-section-btn align-left py-4"><a class="btn btn-primary display-4" href="https://octo8r.gumroad.com/l/SimpleAndPlain" target="_blank">Gumroad $10+</a> <a class="btn btn-primary display-4" href="https://bsta.rs/BMbanT" target="_blank">Beatstars $2</a></div>
             </div>
         </div>
     </div>
@@ -1862,7 +1810,7 @@
                     <p class="mbr-text mbr-fonts-style display-5">Fortis Calore for Knifonium carries you the warmth and analog vibe of the Knif Audio masterpiece recreation. Hope this pack of 400 presets will fulfill and widen an arsenal of Knifonium owners.<br><br><strong>!Requirements</strong>:
 <br>Knifonium plugin in AAX Native, AU, VST2 or VST3&nbsp;<br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/FortisCalore" target="_blank">Gumroad $2+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/H3oVhM" target="_blank">Beatstars $2</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/FortisCalore" target="_blank">Gumroad $10+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/H3oVhM" target="_blank">Beatstars $2</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/xVR1zRWfV30?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -1887,7 +1835,7 @@
                     <p class="mbr-text mbr-fonts-style display-5">This presets pack of 245 for bx_oberhausen features a wide range of presets allowing you to enjoy the personal journey into the world of legendary Oberheim SEM represented and recreated by Brainworx team.&nbsp;<br><br><strong>!Requirements:
 <br></strong>BX_Oberhausen plugin in AAX Native, AU, VST2 or VST3<br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/AnalogJourney" target="_blank">Gumroad $2+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/9OYx5r" target="_blank">Beatstars $2</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/AnalogJourney" target="_blank">Gumroad $10+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/9OYx5r" target="_blank">Beatstars $2</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/RpLGEZEHCsM?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -1912,7 +1860,7 @@
                     <p class="mbr-text mbr-fonts-style display-5">Morph your drum loops into an unpredictable, vast riot by 50 presets of iZotope Trash 2.<br><br>!Requirements: 
 <br>Trash 2 plugin in AAX Native, AU, VST2 or VST3<br></p>
                 </div>
-                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/TrashParticles" target="_blank">Gumroad $2+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/WU2XTg" target="_blank">Beatstars $2</a></div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-primary display-4" href="https://octo8r.gumroad.com/l/TrashParticles" target="_blank">Gumroad $10+</a> <a class="btn btn-md btn-primary display-4" href="https://bsta.rs/WU2XTg" target="_blank">Beatstars $2</a></div>
             </div>
 
             <div class="mbr-figure" style="width: 100%;"><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/4KqjUvp2pss?rel=0&amp;amp;&amp;showinfo=0&amp;autoplay=0&amp;loop=0" width="1280" height="720" frameborder="0" allowfullscreen></iframe></div>
@@ -2016,7 +1964,7 @@
             </div>
         </div>
     </div>
-</section><section class="display-7" style="padding: 0;align-items: center;justify-content: center;flex-wrap: wrap;    align-content: center;display: flex;position: relative;height: 4rem;"><a href="https://mobiri.se/2747897" style="flex: 1 1;height: 4rem;position: absolute;width: 100%;z-index: 1;"><img alt="" style="height: 4rem;" src="data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw=="></a><p style="margin: 0;text-align: center;" class="display-7">&#8204;</p><a style="z-index:1" href="https://mobirise.com/builder/no-code-website-builder.html">No Code Website Builder</a></section><script src="assets/popper/popper.min.js"></script>  <script src="assets/web/assets/jquery/jquery.min.js"></script>  <script src="assets/bootstrap/js/bootstrap.min.js"></script>  <script src="assets/web/assets/cookies-alert-plugin/cookies-alert-core.js"></script>  <script src="assets/web/assets/cookies-alert-plugin/cookies-alert-script.js"></script>  <script src="assets/tether/tether.min.js"></script>  <script src="assets/smoothscroll/smooth-scroll.js"></script>  <script src="assets/viewportchecker/jquery.viewportchecker.js"></script>  <script src="assets/dropdown/js/nav-dropdown.js"></script>  <script src="assets/dropdown/js/navbar-dropdown.js"></script>  <script src="assets/touchswipe/jquery.touch-swipe.min.js"></script>  <script src="assets/parallax/jarallax.min.js"></script>  <script src="assets/sociallikes/social-likes.js"></script>  <script src="assets/theme/js/script.js"></script>  <script src="assets/formoid/formoid.min.js"></script>  
+</section><section class="display-7" style="padding: 0;align-items: center;justify-content: center;flex-wrap: wrap;    align-content: center;display: flex;position: relative;height: 4rem;"><a href="https://mobiri.se/2747897" style="flex: 1 1;height: 4rem;position: absolute;width: 100%;z-index: 1;"><img alt="" style="height: 4rem;" src="data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw=="></a><p style="margin: 0;text-align: center;" class="display-7">&#8204;</p><a style="z-index:1" href="https://mobirise.com">Mobirise </a></section><script src="assets/popper/popper.min.js"></script>  <script src="assets/web/assets/jquery/jquery.min.js"></script>  <script src="assets/bootstrap/js/bootstrap.min.js"></script>  <script src="assets/web/assets/cookies-alert-plugin/cookies-alert-core.js"></script>  <script src="assets/web/assets/cookies-alert-plugin/cookies-alert-script.js"></script>  <script src="assets/tether/tether.min.js"></script>  <script src="assets/smoothscroll/smooth-scroll.js"></script>  <script src="assets/viewportchecker/jquery.viewportchecker.js"></script>  <script src="assets/dropdown/js/nav-dropdown.js"></script>  <script src="assets/dropdown/js/navbar-dropdown.js"></script>  <script src="assets/touchswipe/jquery.touch-swipe.min.js"></script>  <script src="assets/parallax/jarallax.min.js"></script>  <script src="assets/sociallikes/social-likes.js"></script>  <script src="assets/theme/js/script.js"></script>  <script src="assets/formoid/formoid.min.js"></script>  
   
   
 <input name="cookieData" type="hidden" data-cookie-cookiesAlertType='false' data-cookie-customDialogSelector='null' data-cookie-colorText='#424a4d' data-cookie-colorBg='rgb(234, 239, 241)' data-cookie-opacityOverlay='80' data-cookie-bgOpacity='undefined' data-cookie-textButton='Agree' data-cookie-rejectText='REJECT' data-cookie-colorButton='' data-cookie-rejectColor='' data-cookie-colorLink='#424a4d' data-cookie-underlineLink='true' data-cookie-text="We use cookies to give you the best experience. Read our <a href='Privacy-Policy.html'>cookie policy</a>.">
